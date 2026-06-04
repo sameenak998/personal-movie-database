@@ -121,6 +121,7 @@ You have access to these movies on streaming services:
 | Soul (Pixar) | Streaming | Disney+ | 9.5 | 8.0 |
 | Wicked | Streaming | Amazon Prime Video | 9.0 | - |
 | Interstellar | Streaming | Amazon Prime Video | 9.8 | 8.6 |
+| La La Land | Streaming | Netflix | 9.2 | 8.0 |
 | Barbie | Streaming | HBO Max | 8.5 | 7.0 |
 | Everything Everywhere All at Once | Streaming | HBO Max | 9.7 | 8.1 |
 
